@@ -11,7 +11,7 @@ class KDKWebsiteApp {
     kbliCode: '58110',
     officialDomain: 'penerbitkunci.id',
     officialEmail: 'admin@penerbitkunci.id',
-    officialAddress: 'Tangerang Selatan, Banten',
+    officialAddress: 'Jl. RC. Veteran No. 1-i, Bintaro, Jakarta Selatan',
     positioning: 'Penerbit Buku Independen Indonesia dengan Visi Internasional',
     slogan: 'Menerbitkan Kualitas, Menjangkau Dunia'
   };
