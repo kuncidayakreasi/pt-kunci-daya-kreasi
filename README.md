@@ -34,7 +34,7 @@ Formulir Kontak sekarang mengirim data ke endpoint server `POST /api/contact`. E
 
 1. Buat akun di [Resend](https://resend.com/) dan tambahkan/verifikasi domain `penerbitkunci.id` sesuai instruksi Resend (termasuk DNS record yang diminta).
 2. Buat API Key di Resend.
-3. Deploy project ke Vercel dengan **Root Directory** diarahkan ke folder `site` (folder yang berisi `package.json`, `src`, dan `api`). Framework preset: Vite.
+3. Deploy project ke Vercel dengan **Root Directory** diarahkan ke folder `pt-kunci-daya-kreasi` (folder yang berisi `package.json`, `src`, dan `api`). Framework preset: Vite.
 4. Di Vercel, buka **Project Settings → Environment Variables**, lalu tambahkan:
    - `RESEND_API_KEY` = API Key Resend (secret; jangan pernah memakai awalan `VITE_`).
    - `CONTACT_FROM_EMAIL` = `PT Kunci Daya Kreasi <website@penerbitkunci.id>` (alamat/domain pengirim harus sudah diverifikasi di Resend).
